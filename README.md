@@ -4,18 +4,6 @@
 
 A beautiful, responsive chatbot designed to help students and prospective applicants get accurate college-related information through an interactive conversational interface.
 
-![React](https://img.shields.io/badge/React-18.x-blue)
-![Vite](https://img.shields.io/badge/Vite-5.x-purple)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.x-cyan)
-![License](https://img.shields.io/badge/License-MIT-green)
-
----
-
-![React](https://img.shields.io/badge/React-18.x-blue)
-![Vite](https://img.shields.io/badge/Vite-5.x-purple)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.x-cyan)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 ---
 
 ![React](https://img.shields.io/badge/React-18.x-blue)
